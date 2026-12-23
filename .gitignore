@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+server/data/
+server/data-demo/
+web/public/fonts/iranyekan*
+.env
+next-env.d.ts
+*.tsbuildinfo

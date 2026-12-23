@@ -1,0 +1,30 @@
+.page{position:absolute;inset:0;z-index:3;background:var(--bg);display:flex;flex-direction:column}
+.head{flex:none;display:flex;align-items:center;gap:10px;padding:calc(12px + env(safe-area-inset-top)) 16px 10px}
+.who{flex:1;min-width:0;display:flex;align-items:center;gap:10px;min-height:44px;text-align:right}
+.who h1{font-size:17px;line-height:26px;font-weight:700}
+.group{width:44px;height:44px;border-radius:50%;background:#fff;color:var(--l2);display:grid;place-items:center;flex:none}
+.bar{flex:none;margin:0 16px 4px;padding:8px 14px;border-radius:14px;background:#E9E9EE;color:var(--l2);font-size:13px;line-height:20px;text-align:center}
+.body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;padding:0 16px;display:flex;flex-direction:column}
+.body::-webkit-scrollbar{display:none}
+.log{margin-top:auto;padding:12px 0 8px;gap:4px}
+.log :global(.bb) time{display:block;font-size:12px;line-height:16px;color:var(--l2);margin-top:2px}
+.log :global(.bb.me) time{color:#fff}
+.first{margin-top:8px}
+.day{align-self:center;font-size:13px;line-height:20px;color:var(--l2);padding:12px 12px 4px}
+.sys{align-self:center;text-align:center;font-size:13px;line-height:20px;color:var(--l2);padding:6px 20px}
+.none{align-self:center;text-align:center;max-width:300px;padding:0 0 24px}
+.un{align-self:flex-end;max-width:82%;display:flex;flex-direction:column;align-items:flex-end;margin-top:8px}
+.un :global(.bb){max-width:100%}
+.wait{opacity:.62}
+.failed:global(.bb.me){background:#fff;color:var(--l);box-shadow:inset 0 0 0 1.5px rgba(212,66,10,.45)}
+.failed:global(.bb.me) time{color:var(--l2)}
+.state{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;column-gap:10px;font-size:13px;line-height:20px;color:var(--l2);min-height:24px;padding:2px 4px 0}
+.state button{min-height:44px;padding:0 6px;color:var(--at);font-weight:600;font-size:15px;display:inline-flex;align-items:center}
+.state .del{color:var(--l2);font-weight:500}
+.new{position:absolute;bottom:calc(100% + 4px);left:50%;transform:translateX(-50%);height:44px;padding:0 18px;border-radius:22px;background:var(--l);color:#fff;font-size:14px;font-weight:600;display:flex;align-items:center}
+.foot{flex:none;position:relative;padding:6px 16px calc(14px + env(safe-area-inset-bottom))}
+.quick{margin:0 -16px 6px;padding:4px 16px}
+.quick :global(.chip){height:44px;border-radius:22px;padding:0 16px}
+.left{text-align:center;margin-top:8px}
+.foot :global(.say) input:focus-visible{outline:0}
+.foot :global(.say):focus-within{box-shadow:0 0 0 1.5px rgba(176,50,6,.5)}

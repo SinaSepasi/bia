@@ -1,0 +1,1 @@
+{ "compilerOptions": { "target": "ES2024", "lib": ["ESNext"], "strict": true, "noEmit": true, "module": "nodenext", "moduleResolution": "nodenext", "allowImportingTsExtensions": true, "erasableSyntaxOnly": true, "skipLibCheck": true, "types": ["node"] }, "include": ["server", "shared", "tests/e2e"] }
