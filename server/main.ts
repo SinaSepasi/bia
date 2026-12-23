@@ -22,7 +22,7 @@ createServer(async (req, res) => {
   if (req.method === 'OPTIONS') { res.writeHead(204, { 'access-control-max-age': '600' }); return void res.end(); }
   try {
     const u = new URL(req.url || '/', 'http://x'), path = u.pathname.replace(/^\/api\/v1/, '');
-    if (req.method === 'GET' && !u.pathname.startsWith('/api/') && site(u.pathname, res)) return;
+    if ((req.method === 'GET' || req.method === 'HEAD') && !u.pathname.startsWith('/api/') && site(u.pathname, res)) return;
     if (path === '/health') return send(200, { ok: true, now: now() });
     const chunks: Buffer[] = []; let size = 0;
     for await (const c of req) { size += c.length; if (size > 9e6) throw new Fail('bad_input', { why: 'size' }, 413); chunks.push(c); }
